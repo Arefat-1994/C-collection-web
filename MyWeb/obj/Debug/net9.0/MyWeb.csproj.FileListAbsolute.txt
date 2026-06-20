@@ -1,0 +1,9 @@
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.AssemblyInfo.cs
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\C#\MyWeb\obj\Debug\net9.0\MyWeb.RazorAssemblyInfo.cs

@@ -1,0 +1,23 @@
+@page
+@model AddStudentModel
+@{
+    ViewData["Title"] = "Add Student";
+}
+
+<h1>Add Student</h1>
+
+<form method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="Student.FullName" />
+    </div>
+    <div>
+        <label>Grade</label>
+        <input asp-for="Student.Grade" />
+    </div>
+    <div>
+        <label>Fee Paid</label>
+        <input asp-for="Student.FeePaid" />
+    </div>
+    <button type="submit">Add</button>
+</form>
